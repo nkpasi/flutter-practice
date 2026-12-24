@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" font-family="sans-serif" font-size="14">
+  <rect width="700" height="260" fill="#ffffff"/>
+  <text x="350" y="28" text-anchor="middle" font-size="18" font-weight="bold">Variables are labelled boxes</text>
+
+  <g text-anchor="middle">
+    <text x="95" y="75" font-weight="bold">age</text>
+    <rect x="25" y="90" width="140" height="60" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+    <text x="95" y="127" font-size="20">21</text>
+    <text x="95" y="175" fill="#1d4ed8">int</text>
+
+    <text x="260" y="75" font-weight="bold">name</text>
+    <rect x="190" y="90" width="140" height="60" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <text x="260" y="127" font-size="20">'Nathanael'</text>
+    <text x="260" y="175" fill="#15803d">String</text>
+
+    <text x="425" y="75" font-weight="bold">height</text>
+    <rect x="355" y="90" width="140" height="60" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="425" y="127" font-size="20">1.75</text>
+    <text x="425" y="175" fill="#b45309">double</text>
+
+    <text x="590" y="75" font-weight="bold">isStudent</text>
+    <rect x="520" y="90" width="140" height="60" rx="6" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+    <text x="590" y="127" font-size="20">true</text>
+    <text x="590" y="175" fill="#be185d">bool</text>
+  </g>
+
+  <text x="350" y="225" text-anchor="middle" fill="#444">name above the box, value inside, type below</text>
+</svg>

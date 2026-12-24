@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" font-family="sans-serif" font-size="14">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="700" height="420" fill="#ffffff"/>
+  <text x="350" y="26" text-anchor="middle" font-size="18" font-weight="bold">A decision splits the path</text>
+
+  <g text-anchor="middle">
+    <rect x="285" y="44" width="130" height="40" rx="20" fill="#e5e7eb" stroke="#333" stroke-width="2"/>
+    <text x="350" y="69">Start</text>
+
+    <line x1="350" y1="84" x2="350" y2="120" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+    <polygon points="350,120 450,170 350,220 250,170" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="350" y="175">mark &gt;= 50 ?</text>
+
+    <line x1="250" y1="170" x2="150" y2="170" stroke="#333" stroke-width="2"/>
+    <line x1="150" y1="170" x2="150" y2="250" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="200" y="160" fill="#15803d" font-weight="bold">yes</text>
+
+    <line x1="450" y1="170" x2="550" y2="170" stroke="#333" stroke-width="2"/>
+    <line x1="550" y1="170" x2="550" y2="250" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="500" y="160" fill="#b91c1c" font-weight="bold">no</text>
+
+    <rect x="80" y="250" width="140" height="44" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <text x="150" y="277">print 'Pass'</text>
+
+    <rect x="480" y="250" width="140" height="44" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+    <text x="550" y="277">print 'Fail'</text>
+
+    <line x1="150" y1="294" x2="150" y2="340" stroke="#333" stroke-width="2"/>
+    <line x1="150" y1="340" x2="330" y2="340" stroke="#333" stroke-width="2"/>
+    <line x1="550" y1="294" x2="550" y2="340" stroke="#333" stroke-width="2"/>
+    <line x1="550" y1="340" x2="370" y2="340" stroke="#333" stroke-width="2"/>
+    <line x1="350" y1="340" x2="350" y2="362" stroke="#333" stroke-width="2" marker-end="url(#arr)"/>
+
+    <rect x="285" y="364" width="130" height="40" rx="20" fill="#e5e7eb" stroke="#333" stroke-width="2"/>
+    <text x="350" y="389">Continue</text>
+  </g>
+</svg>
