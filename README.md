@@ -4,9 +4,9 @@ Personal learning repository for Dart and Flutter, organized into two books.
 
 ## Book 1: Dart and Programming Thinking
 
-1. [ch1](Book%201/ch1/) — How a program runs (guide in `book_plan_and_chapter1.md`)
-2. [ch2](Book%201/ch2/) — Variables and types (guide in `book1_chapter2.md`)
-3. [ch3](Book%201/ch3/) — Decisions: if, else, switch (guide in `book1_chapter3.md`)
+1. [ch1](Book%201/ch1/) — How a program runs ([guide + two-book plan](Book%201/ch1/ch1_how_a_program_runs.md))
+2. [ch2](Book%201/ch2/) — Variables and types ([guide](Book%201/ch2/ch2_variables_and_types.md), [diagram](Book%201/ch2/ch2_variables.svg))
+3. [ch3](Book%201/ch3/) — Decisions: if, else, switch ([guide](Book%201/ch3/ch3_decisions.md), [diagram](Book%201/ch3/ch3_decision_flow.svg))
 4. [ch4](Book%201/ch4/) — Loops
 5. [ch5](Book%201/ch5/) — Functions
 6. [ch6](Book%201/ch6/) — Lists, sets, maps
